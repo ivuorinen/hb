@@ -9,7 +9,7 @@ shfmt = "3.15.0"
 actionlint = "1.7.12"
 zizmor = "1.33.1"
 # mise installs yamllint, a Python tool, with uv when uv is available.
-uv = "0.13.12"
+uv = "0.13.13"
 yamllint = "1.38.0"
 "npm:browser-sync" = "3.0.4"
 
